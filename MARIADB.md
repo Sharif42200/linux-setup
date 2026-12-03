@@ -111,3 +111,20 @@ sudo systemctl restart mysql
 ```
 sudo systemctl restart mariadb
 ```
+
+
+### 7. Connect with Cloud Panel:
+
+To view the root password for Cloud Panel
+
+```
+sudo clpctl db:show:master-credentials
+```
+
+```
+sudo clpctl db:show:master-credentials
+```
+
+```
+mariadb -h '127.0.0.1' -P '3306' -u 'root' -p
+```
